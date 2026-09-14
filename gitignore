@@ -1,0 +1,30 @@
+# Datos (no se versionan)
+data/
+!data/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Modelos y artefactos pesados
+models/*.pkl
+models/*.joblib
+*.h5
+
+# Credenciales
+kaggle.json
+.env
+
+# Sistema
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
