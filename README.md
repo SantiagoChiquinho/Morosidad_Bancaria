@@ -60,7 +60,7 @@ unzip data/raw/GiveMeSomeCredit.zip -d data/raw
 1. **EDA** — calidad de datos, valores faltantes informativos, códigos centinela, outliers
    y poder predictivo preliminar de cada variable.
 2. **Preprocesamiento** — imputación justificada, tratamiento de valores extremos,
-   construcción de features derivadas y análisis WoE / Information Value.
+   construcción de features derivadas.
 3. **Baseline** — regresión logística con validación cruzada estratificada.
 4. **Gradient boosting** — XGBoost con optimización de hiperparámetros y análisis de umbral
    basado en una matriz de costos.
