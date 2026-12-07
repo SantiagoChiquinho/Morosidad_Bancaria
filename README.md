@@ -64,7 +64,7 @@ unzip data/raw/GiveMeSomeCredit.zip -d data/raw
 3. **Baseline** — regresión logística con validación cruzada estratificada.
 4. **Gradient boosting** — XGBoost con optimización de hiperparámetros y análisis de umbral
    basado en una matriz de costos.
-5. **Interpretabilidad** — valores SHAP a nivel global e individual.
+5. **Interpretabilidad** — análisis de los hallazgos
 6. **Análisis de supervivencia** *(extensión)* — modelado del **tiempo hasta** la morosidad
    mediante Kaplan-Meier y regresión de Cox.
 
